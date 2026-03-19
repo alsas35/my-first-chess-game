@@ -1,5 +1,4 @@
 import pygame
-import sys
 
 # --- CONFIGURATION ---
 WIDTH, HEIGHT = 400, 400
